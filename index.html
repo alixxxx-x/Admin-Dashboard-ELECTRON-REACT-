@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hello World!</title>
+
+    <style>
+      #titlebar {
+      -webkit-app-region: drag;
+      height: 40px;
+      background: transparent;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+      z-index: 1000;
+      position: relative;
+    }
+
+    .window-title {
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .window-btns {
+      display: flex;
+      gap: 8px;
+    }
+
+    .window-btns button {
+      -webkit-app-region: no-drag;
+      border: none;
+      background: #23272f;
+      color: #fff;
+      font-size: 16px;
+      width: 32px;
+      height: 28px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+      margin-top: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .window-btns button:hover {
+      background: #3a3f4b;
+      color: #7d8fd5;
+      box-shadow: 0 2px 6px rgba(97, 151, 251, 0.15);
+    }
+
+    .window-btns button:active {
+      background: #20232a;
+      color: #6076f2;
+    }
+    </style>
+  </head>
+  <body style="border-radius: 10px;">
+    <div id="titlebar">
+      <span class="window-title">blah blah blah</span>
+      <div class="window-btns">
+        <button id="min-btn">–</button>
+        <button id="max-btn">☐</button>
+        <button id="close-btn">×</button>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>
